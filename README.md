@@ -52,14 +52,6 @@ Primary keys, AUTO_INCREMENT, and foreign key constraints are used to maintain d
 - Verify inserted record counts using a custom Python function.
 - Compare actual MySQL table records with expected DataFrame records.
 
-## Python Functions
-
-### 1. generate_unique_email(index)
-Generates a unique fallback email address for invalid or missing email entries.
-
-### 2. verify_record_count(table_name, expected_count)
-Checks the number of records inserted into a MySQL table and verifies whether it matches the expected count.
-
 ## Project Files
 
 | File Name | Description |
